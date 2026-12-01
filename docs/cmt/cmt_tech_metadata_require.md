@@ -64,7 +64,17 @@ The following should be provided for all geophysical survey types:
 | **Land use** | The prevailing land use for the area being surveyed |
 | **Survey type** | The technique used to carry out the survey |
 | **Instrumentation** | Specific information about the type and configuration of the equipment used during the survey |
-| **Area surveyed** | The
+| **Area surveyed** | The area of ground covered during the survey, and the unit of measurement |
+| **Method of coverage** | How the survey area was covered and the data acquired (i.e. gridded data; line data; non-gridded data; scanning) |
+| **Traverse Separation** | The distance between each survey traverse |
+| **Reading Interval** | The distance between each reading along a traverse |
+| **Sampling position** | The exact location where data was recorded (within grid squares or at grid corners) |
+| **Line Sequence** | Used to record the way in which the grid was walked, typically this can be in parallel lines always in the same direction (uni-directional), or back and forth (zigzag/ bi-directional) |
+| **Resolution** | Used to record the spacing between each data point across the x and y axis. |
+| **Survey direction** | The direction in which the first traverse was carried out and where subsequent traverses were located |
+| **Description of File Formats** | Any additional information about the file formats your survey utilises |
+| **Additional Remarks**  | Additional remarks that may be important to reuse the data |
+| **Grid size** | When data has been collected using data grids, the size of overall grid must be documented to allow for the correct computation of the data outputs |
 
 The following should be also be included for the relevant survey type(s):
 
